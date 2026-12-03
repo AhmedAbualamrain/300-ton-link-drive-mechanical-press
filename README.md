@@ -67,11 +67,12 @@ This project was completed as a graduation capstone project by a team of four en
 
 ### My Contributions
 
-• Mechanical design and CAD modeling of selected machine components
-• MATLAB-based kinematic analysis of the link-drive mechanism
-• Engineering calculations and component sizing
-• Material selection
-• Technical documentation and report preparation
+- Led the team of four
+- Mechanical design and CAD modeling
+- MATLAB-based kinematic analysis of the link-drive mechanism
+- Engineering calculations and component sizing
+- Material selection
+- Technical documentation and report preparation
 
 ---
 
