@@ -1,109 +1,84 @@
 # 300-Ton Link Drive Mechanical Press
 
-> Design and Engineering Analysis of a 300-Ton Link Drive Mechanical Press for Automotive Sheet Metal Forming.
+> Design and engineering analysis of a 300-ton link drive mechanical press for automotive sheet metal forming. Graduation capstone project, Işık University.
+
+<p align="center">
+  <img src="Assembly.png" alt="Complete press assembly" width="70%">
+</p>
+
+<p align="center">
+  <a href="Report.pdf"><b>📄 Read the full thesis (PDF)</b></a>
+</p>
 
 ---
 
-## 📖 Project Overview
+## 📖 Overview
 
-This repository presents a graduation capstone project completed at Isik University.
-The project focuses on the complete design and engineering analysis of a **300-Ton Link Drive Mechanical Press** intended for automotive manufacturing applications.
+A complete design of a mechanical press for automotive body panels. The link drive slows the slide near the bottom of the stroke, which gives better forming quality and less die wear than a plain crank press.
 
-The objective was to develop a high-performance mechanical press capable of:
+Design targets:
 
-- Delivering a maximum pressing force of **300 tons (3000 kN)**
-- Producing a **130 mm stroke**
-- Operating at **15 strokes per minute**
-- Optimizing the slide motion using a **Link Drive Mechanism**
-- Ensuring structural safety through engineering calculations and finite element analysis (FEA)
+- Pressing force of **300 tons (3000 kN)**
+- **130 mm** stroke at **15 strokes per minute**
+- Optimised slide motion with a **link drive mechanism**
+- Structural safety confirmed by hand calculations and **finite element analysis (FEA)**
 
-- ---
-
-## 🛠 Software Used
-
-- SolidWorks
-- ANSYS Mechanical
-- MATLAB
-- Microsoft Excel
-
-- ---
-
-## ⚙ Engineering Scope
-
-This project includes:
-
-- Mechanical System Design
-- Link Drive Mechanism Design
-- CAD Modeling
-- Kinematic Analysis
-- Finite Element Analysis (FEA)
-- Stress Analysis
-- Deformation Analysis
-- Fatigue Analysis
-- Modal Analysis
-- Material Selection
-- Motor Selection
-- Engineering Drawings
-
-- ---
-
-## 📊 Key Engineering Specifications
+## 📊 Key specifications
 
 | Parameter | Value |
 |-----------|-------|
-| Press Capacity | 300 Tons (3000 kN) |
-| Stroke Length | 130 mm |
-| Stroke Rate | 15 strokes/min |
-| Mechanism | Link Drive |
-| CAD Software | SolidWorks |
-| Engineering Analysis | ANSYS Mechanical |
-| Kinematic Analysis | MATLAB |
+| Press capacity | 300 t (3000 kN) |
+| Stroke length | 130 mm |
+| Stroke rate | 15 strokes/min |
+| Mechanism | Link drive |
+| CAD | SolidWorks |
+| FEA | ANSYS Mechanical |
+| Kinematics | MATLAB |
 
----
+## ⚙️ Engineering scope
 
-## 👨‍💻 Team & My Contribution
+- Mechanism design and CAD modelling of the full assembly
+- Kinematic analysis of the link drive (MATLAB)
+- Stress, deformation, fatigue and modal analysis (ANSYS)
+- Component sizing, material selection and motor selection
+- Engineering drawings and technical report
 
-This project was completed as a graduation capstone project by a team of four engineering students at **Isik University**.
+## 🛠 Tools
 
-### My Contributions
+SolidWorks · ANSYS Mechanical · MATLAB · Microsoft Excel
 
-- Led the team of four
-- Mechanical design and CAD modeling
-- MATLAB-based kinematic analysis of the link-drive mechanism
+## 👨‍💻 Team and my contribution
+
+Team of four engineering students at Işık University. My part:
+
+- Led the team
+- Mechanical design and CAD modelling
+- MATLAB kinematic analysis of the link drive mechanism
 - Engineering calculations and component sizing
 - Material selection
-- Technical documentation and report preparation
+- Technical documentation and report
 
----
+## 📷 Gallery
 
----
+**MATLAB kinematic analysis**
+<p align="center"><img src="Matlab%20Kinematic%20Analysis.png" alt="MATLAB kinematic analysis" width="80%"></p>
 
-# 📷 Project Gallery
+**ANSYS gear stress analysis**
+<p align="center"><img src="Gear%20Stress%20Analyis.png" alt="Gear stress analysis" width="80%"></p>
 
-## Complete Assembly
+**Connecting rod plate stress**
+<p align="center"><img src="Connecting%20Rode%20Plate%20Stress.png" alt="Connecting rod plate stress" width="80%"></p>
 
-![Assembly](Assembly.png)
+## 📂 Repository contents
 
----
+| File | What it is |
+|---|---|
+| `Report.pdf` | full graduation thesis: calculations, CAD, FEA and drawings |
+| `*.png` | assembly render and analysis results |
 
-## MATLAB Kinematic Analysis
+## Author
 
-![MATLAB](Matlab Kinematic Analysis.png)
+**Ahmed Abualamrain** · Mechatronics Engineer · Valencia, Spain
+[LinkedIn](https://www.linkedin.com/in/ahmed-abualamrain-232b4b262/) · [Email](mailto:ahmad2632001@hotmail.com)
 
----
-
-## ANSYS Gear Stress Analysis
-
-![Gear Stress](Gear Stress Analyis.png)
-
----
-
-## Connecting Rod Plate Stress
-
-![Plate](Connecting Rode Plate Stress.png)
-
-## 📄 Documentation
-
-The complete graduation thesis is available in this repository:
-
-📄 **Report.pdf**
+Licensed under the [MIT License](LICENSE).
